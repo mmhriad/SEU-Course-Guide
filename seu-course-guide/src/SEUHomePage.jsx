@@ -224,8 +224,8 @@ export default function SEUHomePage({ onLogin }) {
           <div>
             <h4 style={{ marginBottom: '1.5rem', fontSize: '15px', color: '#000' }}>Get In Touch</h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '14px', fontSize: '13px', color: '#444' }}>
-              <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>📧 seucourseguide2026@gmail.com</span>
-              <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>📞 +8801674316811</span>
+              <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>📧 mahmudhriad251@gmail.com</span>
+              <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>📞 01633574801</span>
               <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>📍 Southeast University, Tejgaon</span>
             </div>
           </div>
@@ -233,7 +233,7 @@ export default function SEUHomePage({ onLogin }) {
 
         <div style={{ marginTop: '4rem', paddingTop: '1.5rem', borderTop: '1px solid #eee', display: 'flex', justifyContent: 'space-between', fontSize: '13px', color: '#555' }}>
           <span>© 2026 SEU Course Guide. All Right Reserved.</span>
-          <span>Made With ❤️ For Students By Team Three Bits</span>
+          <span>Made With ❤️ For SEU Students By Team Three Bits</span>
         </div>
       </footer>
     </div>
